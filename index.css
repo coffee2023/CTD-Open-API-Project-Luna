@@ -1,10 +1,38 @@
 body{
-    background-color: rgb(78, 49, 12);
+    background-color: rgb(7, 7, 7);
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color: rgb(15, 14, 14);
+    color: rgb(255, 255, 255);
     margin:0;
     padding:0;
     text-align: center;
+}
+#profile{
+    display: flex;
+    margin: auto;
+    width:90%;
+    height: 73vh;
+    background-color: rgb(33, 32, 32);
+    box-shadow: 0px 0px 2rem rgba(17, 36, 143, 0.938);
+}
+#profile button{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    margin-top: 2rem;
+}
+section{
+    padding: 1.2em;
+    margin: 1.5em;
+    align-content: center;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#about{
+    border-left: solid 2px rgb(201, 144, 255);
 }
 h1{
     text-align: center;
@@ -12,21 +40,22 @@ h1{
 }
 h3{
     text-align: center;
-}
+} 
 
-#container{
+#container,#americanContainer{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: 1fr 1fr 1fr;
+    color: black;
 }
-.coffee{
-    display: flex;
+.recipe{
+    display: grid;
     flex-direction: column;
     align-items: center;
     background-color: rgb(255, 255, 255);
     padding: 1rem;
     margin: 1rem;
 }
-.coffee img{
+.recipe img{
     max-width: 100%;
     object-fit: cover;
 }
